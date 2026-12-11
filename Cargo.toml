@@ -1,0 +1,20 @@
+# SPDX-License-Identifier: CPAL-1.0
+[package]
+name = "qldns-server"
+version = "0.1.0"
+edition = "2024"
+license = "CPAL-1.0"
+authors = ["Blaine Bouvier"]
+description = "Native Linux Quantum Leap authoritative name server"
+repository = "https://github.com/WebWalker3D/QLdns-server"
+publish = false
+
+[dependencies]
+quantum-leap = { git = "https://github.com/WebWalker3D/Quantum-Leap.git", rev = "bc5a737f697d48a85f228998c5618ca4e26a4eac" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+clap = { version = "4", features = ["derive"] }
+zeroize = "1"
+
+[profile.dev.package."*"]
+opt-level = 2
